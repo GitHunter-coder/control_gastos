@@ -1,0 +1,71 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1433 >>
+stream
+BT /F1 9 Tf
+1 0 0 1 40 750 Tm (ESTADO DE CUENTA CUENTA DE NOMINA) Tj
+1 0 0 1 40 736 Tm (Periodo del 01/11/2026 al 30/11/2026 \(ejemplo ficticio\)) Tj
+1 0 0 1 40 700 Tm (Fecha) Tj
+1 0 0 1 100 700 Tm (Descripcion) Tj
+1 0 0 1 360 700 Tm (Cargos) Tj
+1 0 0 1 430 700 Tm (Abonos) Tj
+1 0 0 1 500 700 Tm (Saldo) Tj
+1 0 0 1 40 684 Tm (01/11/2026) Tj
+1 0 0 1 100 684 Tm (SALDO INICIAL) Tj
+1 0 0 1 500 684 Tm (10,000.00) Tj
+1 0 0 1 40 670 Tm (02/11/2026) Tj
+1 0 0 1 100 670 Tm (DEPOSITO NOMINA EMPRESA SA) Tj
+1 0 0 1 430 670 Tm (15,000.00) Tj
+1 0 0 1 500 670 Tm (25,000.00) Tj
+1 0 0 1 40 656 Tm (03/11/2026) Tj
+1 0 0 1 100 656 Tm (SPEI PAGO RENTA NOV) Tj
+1 0 0 1 360 656 Tm (6,500.00) Tj
+1 0 0 1 500 656 Tm (18,500.00) Tj
+1 0 0 1 40 642 Tm (05/11/2026) Tj
+1 0 0 1 100 642 Tm (COMPRA SORIANA HIPER) Tj
+1 0 0 1 360 642 Tm (1,200.50) Tj
+1 0 0 1 500 642 Tm (17,299.50) Tj
+1 0 0 1 40 628 Tm (07/11/2026) Tj
+1 0 0 1 100 628 Tm (RETIRO CAJERO) Tj
+1 0 0 1 360 628 Tm (500.00) Tj
+1 0 0 1 500 628 Tm (16,799.50) Tj
+1 0 0 1 40 614 Tm (10/11/2026) Tj
+1 0 0 1 100 614 Tm (PAGO TARJETA BBVA) Tj
+1 0 0 1 360 614 Tm (2,000.00) Tj
+1 0 0 1 500 614 Tm (14,799.50) Tj
+1 0 0 1 40 600 Tm (15/11/2026) Tj
+1 0 0 1 100 600 Tm (DEPOSITO NOMINA EMPRESA SA) Tj
+1 0 0 1 430 600 Tm (15,000.00) Tj
+1 0 0 1 500 600 Tm (29,799.50) Tj
+1 0 0 1 40 586 Tm (18/11/2026) Tj
+1 0 0 1 100 586 Tm (CFE SUMINISTRADOR) Tj
+1 0 0 1 360 586 Tm (480.00) Tj
+1 0 0 1 500 586 Tm (29,319.50) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001726 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1823
+%%EOF

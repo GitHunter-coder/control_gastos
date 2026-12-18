@@ -1,0 +1,75 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1616 >>
+stream
+BT /F1 9 Tf
+1 0 0 1 40 750 Tm (ESTADO DE CUENTA TARJETA DE CREDITO) Tj
+1 0 0 1 40 736 Tm (Periodo: 01 nov 2026 al 30 nov 2026   \(ejemplo ficticio\)) Tj
+1 0 0 1 40 722 Tm (Pago minimo 612.00   Fecha limite de pago 15 dic 2026   Saldo anterior 3,200.00) Tj
+1 0 0 1 40 700 Tm (Fecha) Tj
+1 0 0 1 110 700 Tm (Descripcion) Tj
+1 0 0 1 470 700 Tm (Monto) Tj
+1 0 0 1 40 684 Tm (02 NOV) Tj
+1 0 0 1 110 684 Tm (WALMART SUPERCENTER 1234) Tj
+1 0 0 1 470 684 Tm (1,850.40) Tj
+1 0 0 1 40 670 Tm (05 NOV) Tj
+1 0 0 1 110 670 Tm (FARMACIA GUADALAJARA 55) Tj
+1 0 0 1 470 670 Tm (320.00) Tj
+1 0 0 1 40 656 Tm (06 NOV) Tj
+1 0 0 1 110 656 Tm (UBER EATS MEXICO) Tj
+1 0 0 1 470 656 Tm (245.00) Tj
+1 0 0 1 40 642 Tm (08 NOV) Tj
+1 0 0 1 110 642 Tm (STARBUCKS REFORMA) Tj
+1 0 0 1 470 642 Tm (98.00) Tj
+1 0 0 1 40 628 Tm (10 NOV) Tj
+1 0 0 1 110 628 Tm (NETFLIX.COM) Tj
+1 0 0 1 470 628 Tm (219.00) Tj
+1 0 0 1 40 614 Tm (14 NOV) Tj
+1 0 0 1 110 614 Tm (AMAZON MX MARKETPLACE) Tj
+1 0 0 1 470 614 Tm (1,299.00) Tj
+1 0 0 1 40 600 Tm (18 NOV) Tj
+1 0 0 1 110 600 Tm (CFE SUMINISTRADOR) Tj
+1 0 0 1 470 600 Tm (480.00) Tj
+1 0 0 1 40 586 Tm (19 NOV) Tj
+1 0 0 1 110 586 Tm (TELMEX INFINITUM) Tj
+1 0 0 1 470 586 Tm (499.00) Tj
+1 0 0 1 40 572 Tm (21 NOV) Tj
+1 0 0 1 110 572 Tm (SORIANA HIPER) Tj
+1 0 0 1 470 572 Tm (1,420.30) Tj
+1 0 0 1 40 558 Tm (24 NOV) Tj
+1 0 0 1 110 558 Tm (TALLER MECANICO DON PEPE) Tj
+1 0 0 1 470 558 Tm (900.00) Tj
+1 0 0 1 40 544 Tm (27 NOV) Tj
+1 0 0 1 110 544 Tm (INTERESES ORDINARIOS) Tj
+1 0 0 1 470 544 Tm (612.34) Tj
+1 0 0 1 40 530 Tm (28 NOV) Tj
+1 0 0 1 110 530 Tm (PAGO RECIBIDO GRACIAS) Tj
+1 0 0 1 470 530 Tm (-5,000.00) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001909 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2006
+%%EOF
